@@ -28,5 +28,8 @@ Enrich cards by leveraging information across multiple sources:
 - `code/llm-as-judge.py` - LLM-based evaluation of generated cards
 - `data/all_cards_consolidated.jsonl` - Consolidated evaluation data
 
+**Note:** Detailed prompts and implementation details are available in the respective code files.
+
+
 ## Citation
 If you use this code or data, please cite our paper:
