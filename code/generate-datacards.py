@@ -287,7 +287,7 @@ CRITICAL REMINDERS:
             )
             
             payload = {
-                "model": "gpt-5-mini-2025-08-07",  # 修改为有效的模型名称
+                "model": "gpt-5-mini-2025-08-07",
                 "messages": [
                     {
                         "role": "system", 
@@ -563,8 +563,8 @@ async def main():
         logger.error("Please set OPENAI_API_KEY environment variable")
         return
     
-    INPUT_FILE = "/mnt/shared_disk/datacards/dataset/processed/cleaned_dataset_cards_with_generative_ai.jsonl"  # 您的输入文件路径
-    OUTPUT_FILE = "/mnt/shared_disk/datacards/dataset/processed/generated_data_cards.json"  # 输出文件路径
+    INPUT_FILE = "/mnt/shared_disk/datacards/dataset/processed/cleaned_dataset_cards_with_generative_ai.jsonl"
+    OUTPUT_FILE = "/mnt/shared_disk/datacards/dataset/processed/generated_data_cards.json" 
     
     # Create output directory
     os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
