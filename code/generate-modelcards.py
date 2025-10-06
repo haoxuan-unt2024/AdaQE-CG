@@ -171,8 +171,8 @@ Generate a professional, factual model card based strictly on the available info
     def normalize_data_structure(self, data: Dict) -> Dict:
         """Normalize data structure, ensure all fields exist with empty defaults"""
         normalized_data = {
-            # Basic information - 直接使用源数据的字段
-            'model_id': data.get('model_id', ''),  # 直接获取，不做复杂处理
+            # Basic information
+            'model_id': data.get('model_id', ''), 
             'id': data.get('id', ''),
             'author': data.get('author', ''),
             'sha': data.get('sha', ''),
@@ -347,8 +347,8 @@ Generate a professional, factual model card based strictly on the available info
                 for line_num, line in enumerate(f, 1):
                     try:
                         data = json.loads(line.strip())
-                        # 添加调试信息
-                        if line_num <= 3:  # 打印前3行的model_id
+
+                        if line_num <= 3: 
                             logger.info(f"Line {line_num} original model_id: '{data.get('model_id', 'NOT_FOUND')}'")
                         
                         # Only process generative AI models, but retain complete original data
@@ -356,7 +356,7 @@ Generate a professional, factual model card based strictly on the available info
                             # Normalize data structure
                             normalized_data = self.normalize_data_structure(data)
                             
-                            # 添加调试信息
+
                             if line_num <= 3:
                                 logger.info(f"Line {line_num} normalized model_id: '{normalized_data.get('model_id', 'NOT_FOUND')}'")
                             
@@ -443,7 +443,7 @@ Generate a professional, factual model card based strictly on the available info
         
         # Check checkpoint
         processed_results = self.load_checkpoint(output_file)
-        # 修复：正确处理空字符串的情况
+
         processed_ids = {r.get('model_id') for r in processed_results 
                         if r.get('model_id') is not None and r.get('model_id') != ''}
         
@@ -456,7 +456,7 @@ Generate a professional, factual model card based strictly on the available info
         
         logger.info(f"Total generative AI models: {total_models}, Already processed: {processed_count}, Remaining: {len(remaining_models)}")
         
-        # 添加调试信息
+
         if remaining_models:
             logger.info(f"First few remaining models: {[m.get('model_id', 'NO_ID') for m in remaining_models[:3]]}")
         
