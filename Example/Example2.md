@@ -1,4 +1,4 @@
-Evaluate by Gemini 2.5 Pro (only compare Model Details\Intended Use\Generative Capabilities)
+Evaluated by Gemini 2.5 Pro (only compare Model Details\Intended Use\Generative Capabilities)
 
 ### Overall Summary
 
