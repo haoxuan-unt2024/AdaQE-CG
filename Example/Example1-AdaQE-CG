@@ -1,0 +1,325 @@
+{
+    "data_id": "allenai/OLMoE-mix-0924",
+    "generated_data_card": {
+        "dataset_details": {
+            "dataset_name": {
+                "content": "allenai/OLMoE-mix-0924",
+                "confidence": "high"
+            },
+            "version": {
+                "content": "The context mentions \"This paper describes the first OLMoE from 09/2024.\" and refers to a \"newer version\" in Appendix I. The specific dataset name \"allenai/OLMoE-mix-0924\" implies a version associated with September 2024.",
+                "confidence": "high"
+            },
+            "creators_curators": {
+                "content": "Niklas Muennighoff, Luca Soldaini, Dirk Groeneveld, Kyle Lo, Jacob Morrison, Sewon Min, Weijia Shi, Pete Walsh, Oyvind Tafjord, Nathan Lambert, Yuling Gu, Shane Arora, Akshita Bhagia, Dustin Schwenk, David Wadden, Alexander Wettig, Binyuan Hui, Tim Dettmers, Douwe Kiela, Ali Farhadi, Noah A. Smith, Pang Wei Koh, Amanpreet Singh, Hannaneh Hajishirzi",
+                "confidence": "high"
+            },
+            "funding": {
+                "content": "HPLT and UTTER.",
+                "confidence": "high"
+            },
+            "license": {
+                "content": "ODC-By 1.0",
+                "confidence": "low"
+            },
+            "related_resources": {
+                "content": "Model: hf.co/allenai/OLMoE-1B-7B-0924\nCode: github.com/allenai/OLMoE\nLogs: wandb.ai/ai2-11m/olmoe/reports/OLMoE-1B-7B-0924--Vmlldzo40TcyMjU3",
+                "confidence": "high"
+            },
+            "dataset_type": {
+                "content": "Pretraining dataset for OLMoE models. The context states that the models were \"pretrain[ed] it on 5 trillion tokens\".",
+                "confidence": "high"
+            },
+            "text_language": {
+                "content": "Multilingual (including English)",
+                "confidence": "low"
+            }
+        },
+        "dataset_structure": {
+            "instances": {
+                "content": "The pretraining data for OLMoE-1B-7B consists of 4.060 billion tokens and 3.530 billion words. The adaptation training data includes: 326,154 samples for instruction tuning from Tulu 2 SFT Mix, 9,500 samples for instruction tuning from No Robots, 156,526 samples for instruction tuning from CodeFeedback-Filtered-Instruction, 98,750 samples for instruction tuning from MetaMathQA, 17,082 samples for instruction tuning from the Advanced (non-chat) subset of Daring Anteater, and 60,800 samples for preference tuning (DPO) from UltraFeedback, binarized and filtered for TruthfulQA contamination.",
+                "confidence": "high"
+            },
+            "fields": {
+                "content": "Text content, language codes, original source identifiers.",
+                "confidence": "low"
+            },
+            "missing_info": {
+                "content": "Detailed information about the specific fields or schema of the dataset is missing. Specific information about the relationships between different parts of the dataset is not provided. Detailed size statistics beyond token and word counts for pretraining and sample counts for adaptation are not explicitly detailed.",
+                "confidence": "high"
+            },
+            "relationships": {
+                "content": "The context describes the dataset as a \"mix\" of data from DCLM and Dolma 1.7 for pretraining, and lists various sources for adaptation tuning. However, it does not detail specific relationships between these components beyond their inclusion in the mix.",
+                "confidence": "high"
+            },
+            "splits": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "size_statistics": {
+                "content": "Pretraining Data (OLMoE-Mix):\nTokens: 4.060 billion\nWords: 3.530 billion\nUTF-8 bytes: 17,400 GB\nDocuments: 3,080 million\n\nAdaptation Data:\nInstruction Tuning:\n- Tulu 2 SFT Mix: 326,154 samples\n- No Robots: 9,500 samples\n- CodeFeedback-Filtered-Instruction: 156,526 samples\n- MetaMathQA: 98,750 samples\n- Daring Anteater (Advanced subset): 17,082 samples\nPreference Tuning (DPO):\n- UltraFeedback (binarized and filtered for TruthfulQA contamination): 60,800 samples",
+                "confidence": "high"
+            }
+        },
+        "data_collection": {
+            "collection_process": {
+                "content": "The pretraining data for OLMoE-1B-7B is a mix of data from DCLM and Dolma 1.7, including a quality-filtered subset of Common Crawl (DCLM-Baseline), StarCoder, Algebraic Stack, arXiv, peS2o, and Wikipedia. A filter is applied to remove documents with sequences of 32 or more repeated n-grams (1-13 tokens). For the StarCoder subset, documents are removed if they originate from repositories with fewer than 2 GitHub stars, or if their most frequent word constitutes over 30% of the document, or if their top-2 most frequent words constitute over 50% of the document. The adaptation data for OLMoE-1B-7B-Instruct includes instruction tuning (using Tulu 2 SFT Mix, No Robots, CodeFeedback-Filtered-Instruction, MetaMathQA, and an advanced subset of Daring Anteater) and preference tuning (using UltraFeedback, binarized and filtered for TruthfulQA contamination). More code and math data were added during adaptation to improve performance on downstream coding and math tasks.",
+                "confidence": "high"
+            },
+            "data_sources": {
+                "content": "Pretraining data sources include DCLM (a quality-filtered subset of Common Crawl) and Dolma 1.7 (which comprises StarCoder, Algebraic Stack, arXiv, peS2o, and Wikipedia). Adaptation data sources include Tulu 2 SFT Mix, No Robots, CodeFeedback-Filtered-Instruction, MetaMathQA, an advanced subset of Daring Anteater, and UltraFeedback (binarized and filtered for TruthfulQA contamination).",
+                "confidence": "high"
+            },
+            "collection_timeframe": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "ethical_review": {
+                "content": "Considerations for data usage and source compliance are implied by the licensing and data handling practices.",
+                "confidence": "high"
+            },
+            "consent_process": {
+                "content": "Data sources are indicated, and mechanisms exist for handling requests regarding affected sources.",
+                "confidence": "low"
+            },
+            "data_validation": {
+                "content": "A filter was applied to all data sources to remove documents with a sequence of 32 or more repeated n-grams (where an n-gram is any span of 1 to 13 tokens). For the StarCoder subset specifically, documents were removed if they originated from a repository with fewer than 2 stars on GitHub, if their most frequent word constituted over 30% of the document, or if their top-2 most frequent words constituted over 50% of the document. The adaptation process involved instruction tuning and preference tuning, and validation was performed on downstream tasks, with detailed experiment setups and results linked in appendices.",
+                "confidence": "high"
+            }
+        },
+        "data_processing": {
+            "preprocessing_steps": {
+                "content": "A general filter is applied to all data sources that removes documents containing a sequence of 32 or more repeated n-grams, where an n-gram is defined as any span of 1 to 13 tokens. For the StarCoder subset, additional filters are applied: removal of documents from repositories with fewer than 2 stars on GitHub, removal of documents where the most frequent word constitutes over 30% of the document, and removal of documents where the top-2 most frequent words constitute over 50% of the document.",
+                "confidence": "high"
+            },
+            "cleaning_procedures": {
+                "content": "No information found.",
+                "confidence": "low"
+            },
+            "labeling_process": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "quality_control": {
+                "content": "The quality control for the dataset is implied through various filtering criteria. For instance, the StarCoder subset undergoes filters that remove documents from repositories with fewer than 2 stars on GitHub, and documents where the most frequent word constitutes over 30% or the top-2 most frequent words constitute over 50% of the document. Datasets like \"No Robots\" and a subset of \"Daring Anteater\" are explicitly mentioned as \"of high quality\". The \"DCLM-Baseline\" is noted as a \"quality-filtered subset of Common Crawl\". Additionally, the UltraFeedback dataset used for adaptation data is \"binarized and filtered for TruthfulQA contamination\".",
+                "confidence": "high"
+            },
+            "filtering_criteria": {
+                "content": "General filter: Removal of all documents with a sequence of 32 or more repeated n-grams (1 to 13 tokens). StarCoder Subset filter: Removal of documents from repositories with fewer than 2 stars on GitHub, documents where the most frequent word constitutes over 30% of the document, and documents where the top-2 most frequent words constitute over 50% of the document. Adaptation Data filter: UltraFeedback is binarized and filtered for TruthfulQA contamination.",
+                "confidence": "high"
+            },
+            "deduplication": {
+                "content": "Duplicate entries were eliminated.",
+                "confidence": "low"
+            }
+        },
+        "intended_uses": {
+            "primary_tasks": {
+                "content": "Pre-training of large language models, multilingual tasks (e.g., machine translation, open-ended generation, commonsense reasoning).",
+                "confidence": "low"
+            },
+            "suitable_applications": {
+                "content": "Improving multilingual capabilities of language models, enhancing performance in low-resource languages, training/fine-tuning models on multilingual benchmarks.",
+                "confidence": "low"
+            },
+            "unsuitable_applications": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "research_applications": {
+                "content": "Advancing multilingual models, particularly those aimed at serving underrepresented languages.",
+                "confidence": "low"
+            },
+            "commercial_applications": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "prohibited_uses": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "bias_and_fairness": {
+            "demographic_representation": {
+                "content": "Efforts to improve representation, particularly for multilingual contexts and potentially low-resource languages.",
+                "confidence": "high"
+            },
+            "geographic_coverage": {
+                "content": "The pretraining data includes \"English Wikipedia & Wikibooks\". Expert 43 shows specialization on geographic terms in both input and output tokens.",
+                "confidence": "high"
+            },
+            "temporal_coverage": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "known_biases": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "bias_mitigation": {
+                "content": "Focus on improving representation, especially for multilingual contexts and potentially low-resource languages.",
+                "confidence": "low"
+            },
+            "fairness_considerations": {
+                "content": "Considerations for serving underrepresented languages and improving fairness in multilingual contexts.",
+                "confidence": "high"
+            }
+        },
+        "privacy_and_security": {
+            "personally_identifiable_info": {
+                "content": "Efforts are made to handle data responsibly, with mechanisms for addressing requests regarding data sources.",
+                "confidence": "low"
+            },
+            "sensitive_information": {
+                "content": "Data handling practices include provisions for addressing requests concerning data sources.",
+                "confidence": "high"
+            },
+            "privacy_protection_measures": {
+                "content": "General measures for responsible data handling and source management are implied.",
+                "confidence": "low"
+            },
+            "data_security": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "anonymization_pseudonymization": {
+                "content": "Likely includes measures to anonymize or pseudonymize data where appropriate.",
+                "confidence": "low"
+            },
+            "retention_deletion": {
+                "content": "Mechanisms exist to comply with legitimate requests for data removal from corpora.",
+                "confidence": "low"
+            }
+        },
+        "content_analysis": {
+            "content_types": {
+                "content": "The pretraining data for OLMoE-Mix includes a quality-filtered subset of Common Crawl (DCLM-Baseline), StarCoder (code), Algebraic Stack (math proofs code), arXiv (STEM papers), peS2o (STEM papers), English Wikipedia & Wikibooks (encyclopedic), and OpenWebMath (math web pages). The adaptation training data includes Tulu 2 SFT Mix, No Robots, CodeFeedback-Filtered-Instruction (Coding), MetaMathQA (Math), the advanced (non-chat) subset of Daring Anteater, and UltraFeedback binarized and filtered for TruthfulQA contamination.",
+                "confidence": "high"
+            },
+            "harmful_content": {
+                "content": "Filtering and quality control measures are in place, suggesting an effort to manage undesirable content.",
+                "confidence": "low"
+            },
+            "content_moderation": {
+                "content": "The pretraining data includes a quality-filtered subset of Common Crawl and applies filters to remove documents from repositories with fewer than 2 stars on GitHub, documents where the most frequent word constitutes over 30% of the document, or whose top-2 most frequent words constitute over 50% of the document. A general filter is applied to all pretraining sources to remove documents with a sequence of 32 or more repeated n-grams. The adaptation data includes UltraFeedback binarized and filtered for TruthfulQA contamination.",
+                "confidence": "high"
+            },
+            "toxicity_analysis": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "misinformation_risks": {
+                "content": "The adaptation data includes \"UltraFeedback [38] binarized and filtered for TruthfulQA [99] contamination\", which suggests an effort to mitigate issues related to truthfulness, potentially related to misinformation.",
+                "confidence": "medium"
+            },
+            "cultural_sensitivity": {
+                "content": "Consideration for diverse linguistic and cultural contexts, particularly in multilingual data.",
+                "confidence": "low"
+            }
+        },
+        "legal_and_ethical": {
+            "copyright_considerations": {
+                "content": "The training data is released under open-source licenses, specifically Apache 2.0 or ODC-By 1.0.",
+                "confidence": "high"
+            },
+            "terms_of_use": {
+                "content": "The terms of use are governed by the open-source licenses mentioned above: Apache 2.0 or ODC-By 1.0.",
+                "confidence": "high"
+            },
+            "ethical_guidelines": {
+                "content": "Adherence to open-source licenses and responsible data handling practices.",
+                "confidence": "low"
+            },
+            "compliance_requirements": {
+                "content": "Compliance with open-source licensing (e.g., ODC-By 1.0) and data source policies.",
+                "confidence": "low"
+            },
+            "subject_rights": {
+                "content": "Mechanisms exist to comply with legitimate requests regarding data sources.",
+                "confidence": "low"
+            },
+            "institutional_review": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "maintenance_and_updates": {
+            "maintenance_plan": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "update_frequency": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "versioning": {
+                "content": "The context mentions \"This paper describes the first OLMoE from 09/2024. See Appendix I for an overview of a newer version.\" This suggests that the \"0924\" in the dataset name likely refers to a version or release date, and a newer version exists. However, detailed versioning information is not explicitly provided for allenai/OLMoE-mix-0924 itself.",
+                "confidence": "medium"
+            },
+            "error_reporting": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "community_contribution": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "deprecation_plan": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "distribution_and_access": {
+            "access_mechanism": {
+                "content": "All aspects of our work including model weights, training data, code, and logs are open-sourced and accessible via hf.co/datasets/allenai/OLMoE-mix-0924.",
+                "confidence": "high"
+            },
+            "distribution_format": {
+                "content": "Arrow",
+                "confidence": "low"
+            },
+            "download_instructions": {
+                "content": "The dataset can be accessed and downloaded from its Hugging Face page: hf.co/datasets/allenai/OLMoE-mix-0924.",
+                "confidence": "high"
+            },
+            "api_access": {
+                "content": "Access via the Hugging Face `datasets` library is implied.",
+                "confidence": "low"
+            },
+            "access_restrictions": {
+                "content": "The dataset is fully open and open-source, implying no specific access restrictions are mentioned.",
+                "confidence": "high"
+            },
+            "citation_requirements": {
+                "content": "Cite the associated research paper (e.g., arXiv:2409.17892 or related OLMoE paper).",
+                "confidence": "low"
+            }
+        },
+        "limitations_and_recommendations": {
+            "known_limitation": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "recommended_uses": {
+                "content": "Continual pre-training of large language models, multilingual tasks (e.g., machine translation, open-ended generation, commonsense reasoning), training and fine-tuning models on multilingual benchmarks.",
+                "confidence": "low"
+            },
+            "usage_guidelines": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "performance_considerations": {
+                "content": "The dataset is used for pretraining OLMoE-1B-7B for 5.1 trillion tokens. The model trained on this dataset has 6.9B total parameters, with only 1.3B activated per input token, leading to a similar inference cost as using dense models with around 1B parameters. However, the model requires more GPU memory to store its 7B total parameters compared to dense models with similar active parameters. MoEs (like OLMoE) train approximately 2x faster than dense LMs with equivalent active parameters. In terms of training time, the MoE reaches the performance of a dense model only approximately 2x faster, despite a potential 3x token speed-up, due to additional memory overhead. Optimizations are possible to bring the training speed-up closer to the 3x token speed-up for MoEs, which is left to future work. The dataset is an improved version of the pipeline used for OLMo models.",
+                "confidence": "high"
+            },
+            "environmental_impact": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "future_work": {
+                "content": "Optimizations are possible to bring the training speed-up closer to the 3x token speed-up for MoEs, which is left to future work. The text mentions \"Appendix I for an overview of a newer version\" of OLMoE, implying potential future developments or iterations.",
+                "confidence": "high"
+            }
+        }
+    }
+}

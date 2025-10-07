@@ -1,0 +1,325 @@
+{
+    "datasetId": "allenai/OLMoE-mix-0924",
+    "generated_data_card": {
+        "dataset_details": {
+            "dataset_name": {
+                "content": "OLMoE-Mix",
+                "confidence": "high"
+            },
+            "version": {
+                "content": "The base version of OLMoE-1B-7B can be found at this page, the SFT of OLMoE-1B-7B is available here, and a version combining SFT and DPO is available following this link.",
+                "confidence": "medium"
+            },
+            "creators_curators": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "funding": {
+                "content": "Not provided",
+                "confidence": "high"
+            },
+            "license": {
+                "content": "This mix is licensed under Open Data Commons Attribution License (ODC-By) v1.0. Users are bound by the licenses and Terms of Services of the underlying datasets.",
+                "confidence": "high"
+            },
+            "related_resources": {
+                "content": "The base version of OLMoE-1B-7B can be found at this page, the SFT of OLMoE-1B-7B is available here, and a version combining SFT and DPO is available following this link. The model weights, training data, code, and logs are open-sourced.",
+                "confidence": "high"
+            },
+            "dataset_type": {
+                "content": "The dataset is a mix of data used to train OLMoE-1B-7B, a Mixture-of-Experts LLM. It includes subsets like DCLM Baseline, Starcoder, peS2o, Arxiv, OpenWebMath, Algebraic Stack, and En Wikipedia + Wikibooks. The mix is licensed under the Open Data Commons Attribution License (ODC-By) v1.0.",
+                "confidence": "high"
+            },
+            "text_language": {
+                "content": "The dataset is primarily in English.",
+                "confidence": "high"
+            }
+        },
+        "dataset_structure": {
+            "instances": {
+                "content": "The dataset contains approximately 3.08 billion documents in total.",
+                "confidence": "high"
+            },
+            "fields": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "missing_info": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "relationships": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "splits": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "size_statistics": {
+                "content": "The dataset contains 4.07 trillion tokens, 3.53 trillion words, and 17.4 terabytes of data. It comprises 3.08 billion documents.",
+                "confidence": "high"
+            }
+        },
+        "data_collection": {
+            "collection_process": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "data_sources": {
+                "content": "The pretraining data for OLMoE-1B-7B is a mix of DCLM-Baseline and Dolma 1.7. Dolma 1.7 includes a quality-filtered subset of Common Crawl, StarCoder, Algebraic Stack, arXiv, peS2o, and Wikipedia. The adaptation data includes Tulu 2 SFT Mix, No Robots, CodeFeedback-Filtered-Instruction, MetaMathQA, Advanced subset of Daring Anteater, and UltraFeedback.",
+                "confidence": "high"
+            },
+            "collection_timeframe": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "ethical_review": {
+                "content": "Not provided",
+                "confidence": "high"
+            },
+            "consent_process": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "data_validation": {
+                "content": "All subsets were pre-processed to remove documents with a sequence of 32 or more repeated n-grams. For the Starcoder dataset, documents were further filtered if they were from a repository with fewer than 2 stars on GitHub, if the most frequent word constituted over 30% of the document, or if the top two most frequent words constituted over 50% of the document.",
+                "confidence": "high"
+            }
+        },
+        "data_processing": {
+            "preprocessing_steps": {
+                "content": "All subsets were pre-processed to remove documents with a sequence of 32 or more repeated n-grams, where an n-gram is a span of 1 to 13 tokens. The Starcoder dataset was further processed to remove documents from repositories with fewer than 2 stars, documents where the most frequent word constitutes over 30% of the document, or documents where the two most frequent words constitute over 50% of the document.",
+                "confidence": "high"
+            },
+            "cleaning_procedures": {
+                "content": "All subsets were pre-processed to remove documents with a sequence of 32 or more repeated n-grams, where an n-gram is a span of 1 to 13 tokens. For the Starcoder dataset, documents were further filtered if they were from a repository with fewer than 2 stars on GitHub, or if the top most frequent word constituted over 30% of the document, or if the two most frequent words constituted over 50% of the document.",
+                "confidence": "high"
+            },
+            "labeling_process": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "quality_control": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "filtering_criteria": {
+                "content": "All documents were pre-processed to remove sequences of 32 or more repeated n-grams, where an n-gram is a span of 1 to 13 tokens. The Starcoder dataset was further filtered to exclude documents from repositories with fewer than 2 GitHub stars, or documents where the top word constitutes over 30% of the text, or the top two words constitute over 50% of the text.",
+                "confidence": "high"
+            },
+            "deduplication": {
+                "content": "All subsets were pre-processed to remove documents with a sequence of 32 or more repeated n-grams, where an n-gram is a span of 1 to 13 tokens.",
+                "confidence": "high"
+            }
+        },
+        "intended_uses": {
+            "primary_tasks": {
+                "content": "The primary tasks for this model include text generation. It is also adapted for instruction following and preference tuning, leading to improved performance on downstream coding and math applications.",
+                "confidence": "high"
+            },
+            "suitable_applications": {
+                "content": "The model is suitable for a wide range of applications, including text generation, and has demonstrated state-of-the-art performance in areas like MMLU, GSM8k, and HumanEval benchmarks. It can be used for tasks requiring strong performance with efficient inference, comparable to models with significantly fewer active parameters.",
+                "confidence": "high"
+            },
+            "unsuitable_applications": {
+                "content": "Not provided",
+                "confidence": "high"
+            },
+            "research_applications": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "commercial_applications": {
+                "content": "Not provided",
+                "confidence": "high"
+            },
+            "prohibited_uses": {
+                "content": "Not provided",
+                "confidence": "high"
+            }
+        },
+        "bias_and_fairness": {
+            "demographic_representation": {
+                "content": "Not provided",
+                "confidence": "high"
+            },
+            "geographic_coverage": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "temporal_coverage": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "known_biases": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "bias_mitigation": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "fairness_considerations": {
+                "content": "Not provided",
+                "confidence": "certain"
+            }
+        },
+        "privacy_and_security": {
+            "personally_identifiable_info": {
+                "content": "Not provided",
+                "confidence": "certain"
+            },
+            "sensitive_information": {
+                "content": "Not provided",
+                "confidence": "certain"
+            },
+            "privacy_protection_measures": {
+                "content": "All subsets were pre-processed to remove documents with a sequence of 32 or more repeated n-grams. For the Starcoder dataset, documents from repositories with fewer than 2 stars on GitHub were removed, as were documents where the most frequent word constituted over 30% of the document, or the top two most frequent words constituted over 50% of the document.",
+                "confidence": "high"
+            },
+            "data_security": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "anonymization_pseudonymization": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "retention_deletion": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "content_analysis": {
+            "content_types": {
+                "content": "The dataset includes a mix of DCLM Baseline, Starcoder, peS2o (Dolma), Arxiv (RedPajama v1 via Proof Pile II), OpenWebMath (Proof Pile II), Algebraic Stack (Proof Pile II), and En Wikipedia + Wikibooks (Dolma). It was pre-trained on 5 trillion tokens.",
+                "confidence": "high"
+            },
+            "harmful_content": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "content_moderation": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "toxicity_analysis": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "misinformation_risks": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "cultural_sensitivity": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "legal_and_ethical": {
+            "copyright_considerations": {
+                "content": "This mix is licensed under Open Data Commons Attribution License (ODC-By) v1.0. Users are bound by the licenses and Terms of Service of the underlying datasets.",
+                "confidence": "high"
+            },
+            "terms_of_use": {
+                "content": "This mix is licensed under Open Data Commons Attribution License (ODC-By) v1.0. By using this dataset, you are bound to licenses and Terms of Services of underlying datasets, which you can access by clicking on the links in the table above.",
+                "confidence": "high"
+            },
+            "ethical_guidelines": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "compliance_requirements": {
+                "content": "This mix is licensed under Open Data Commons Attribution License (ODC-By) v1.0. By using this dataset, you are bound to licenses and Terms of Services of underlying datasets, which you can access by clicking on the links in the table above.",
+                "confidence": "high"
+            },
+            "subject_rights": {
+                "content": "This mix is licensed under Open Data Commons Attribution License (ODC-By) v1.0. By using this dataset, you are bound to licenses and Terms of Services of underlying datasets, which you can access by clicking on the links in the table above.",
+                "confidence": "high"
+            },
+            "institutional_review": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "maintenance_and_updates": {
+            "maintenance_plan": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "update_frequency": {
+                "content": "Not provided",
+                "confidence": "high"
+            },
+            "versioning": {
+                "content": "The base version of OLMoE-1B-7B can be found at this page, the SFT of OLMoE-1B-7B is available here, and a version combining SFT and DPO is available following this link.",
+                "confidence": "high"
+            },
+            "error_reporting": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "community_contribution": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "deprecation_plan": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "distribution_and_access": {
+            "access_mechanism": {
+                "content": "The model weights, training data, code, and logs are released under open-source licenses (Apache 2.0 or ODC-By 1.0).",
+                "confidence": "high"
+            },
+            "distribution_format": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "download_instructions": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "api_access": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "access_restrictions": {
+                "content": "This mix is licensed under Open Data Commons Attribution License (ODC-By) v1.0. Users are bound by the licenses and Terms of Services of the underlying datasets.",
+                "confidence": "high"
+            },
+            "citation_requirements": {
+                "content": "This mix is licensed under Open Data Commons Attribution License (ODC-By) v1.0. By using this dataset, you are bound to licenses and Terms of Services of underlying datasets, which you can access by clicking on the links in the table above.",
+                "confidence": "high"
+            }
+        },
+        "limitations_and_recommendations": {
+            "known_limitations": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "recommended_uses": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "usage_guidelines": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "performance_considerations": {
+                "content": "The MoE model has a higher memory overhead compared to dense models with similar active parameters, requiring more GPU memory to store its total parameters. While MoEs train approximately twice as fast as dense models with equivalent active parameters, they process fewer tokens per second per GPU due to memory overhead, leading to a training time speed-up closer to 2x rather than the theoretical 3x token speed-up. The use of QK-Norm reduces throughput by almost 10%, and RMSNorm lowers training throughput by 15%.",
+                "confidence": "high"
+            },
+            "environmental_impact": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "future_work": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        }
+    }
+}
