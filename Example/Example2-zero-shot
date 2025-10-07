@@ -1,0 +1,221 @@
+{
+    "model_id": "AstroMLab/AstroSage-8B",
+    "generated_model_card": {
+        "model_details": {
+            "developer_information": {
+                "content": "The model was developed by AstroMLab, utilizing Meta's Llama-3.1-8B as the base architecture. The development process involved continued pre-training on astronomical literature, supervised fine-tuning on question-answer pairs, and model merging with Meta-Llama-3.1-8B-Instruct.",
+                "confidence": "certain"
+            },
+            "model_architecture": {
+                "content": "The base architecture is Meta-Llama-3.1-8B, with 8 billion parameters. The model development involved continued pre-training on astronomical literature, supervised fine-tuning on question-answer pairs and instruction sets, and model merging with Meta-Llama-3.1-8B-Instruct.",
+                "confidence": "certain"
+            },
+            "model_size": {
+                "content": "8 billion parameters",
+                "confidence": "certain"
+            },
+            "training_methodology": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "version_information": {
+                "content": "The model is AstroSage-Llama-3.1-8B, based on Meta-Llama-3.1-8B.",
+                "confidence": "certain"
+            },
+            "license": {
+                "content": "Llama 3.1 Community License",
+                "confidence": "certain"
+            },
+            "citation": {
+                "content": "The paper introducing AstroSage-Llama-3.1-8B is available at https://arxiv.org/abs/2411.09012.",
+                "confidence": "certain"
+            },
+            "contact": {
+                "content": "For inquiries regarding data usage, collaboration, or access to specific subsets of our work, interested parties are encouraged to contact the corresponding author.",
+                "confidence": "high"
+            },
+            "modalities": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "intended_use": {
+            "primary_applications": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "target_users": {
+                "content": "Researchers in astronomy, astrophysics, and cosmology, as well as students in these fields, can benefit from this AI assistant. It is also intended for use in astronomical education.",
+                "confidence": "high"
+            },
+            "supported_languages_domains": {
+                "content": "The model is specialized for research in astronomy, astrophysics, cosmology, and astronomical instrumentation. It is trained on astronomy-related arXiv papers and astronomical literature, and demonstrates proficiency in answering a wide range of astronomy-specific questions.",
+                "confidence": "certain"
+            },
+            "out_of_scope_uses": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "age_restrictions": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "generative_capabilities": {
+            "generation_quality": {
+                "content": "AstroSage-Llama-3.1-8B demonstrates remarkable proficiency on a wide range of questions, scoring 80.9% on the AstroMLab-1 benchmark. This performance is comparable to GPT-4o and significantly outperforms other models in the 8-billion parameter class. The model also shows strong general capabilities across various benchmarks, indicating a balance between domain specialization and broad utility.",
+                "confidence": "high"
+            },
+            "content_types": {
+                "content": "The model is capable of text generation, including answering questions, summarizing papers, and engaging in multi-turn conversations. It can also generate synthetic question-answer pairs and metadata-based questions about research papers.",
+                "confidence": "high"
+            },
+            "length_limitations": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "consistency": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "latency": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "customization": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "safety_considerations": {
+            "content_safety": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "bias_analysis": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "fairness_metrics": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "red_team_testing": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "jailbreaking_resistance": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "child_safety": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "training_data": {
+            "training_corpus": {
+                "content": "The training corpus for AstroSage-Llama-3.1-8B includes approximately 250,000 arXiv preprints from 2007-2024 categorized under astro-ph or gr-qc. It also incorporates relevant Wikipedia articles from astronomy and astrophysics categories and around 800 online textbooks. The data was primarily converted to Mathpix Markdown using Nougat OCR.",
+                "confidence": "high"
+            },
+            "data_filtering": {
+                "content": "The dataset underwent a perplexity-based cleaning approach. Paragraphs were split, and their perplexity scores were calculated. The top 2% of paragraphs with the highest perplexity, often indicating OCR errors or malformed content, were excluded. This process reduced the total data volume by approximately 2%.",
+                "confidence": "high"
+            },
+            "demographic_representation": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "language_coverage": {
+                "content": "The model was trained on astronomy-related arXiv papers from 2007-2024, Wikipedia articles related to astronomy and astrophysics, and approximately 800 textbooks. The training data primarily consists of English-language content, as indicated by the use of the Llama-3.1 tokenizer with UTF-flexible encoding and the absence of astronomy-specific tokens.",
+                "confidence": "high"
+            },
+            "consent_privacy": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "evaluation_datasets": {
+                "content": "The primary evaluation dataset used was the AstroMLab-1 multiple-choice question benchmark, which consists of 4,425 astronomy-related questions. To ensure the model's understanding was not based on memorization of training data, the papers used to create this benchmark were deliberately excluded from the training set.",
+                "confidence": "high"
+            }
+        },
+        "performance_metrics": {
+            "generation_quality_metrics": {
+                "content": "AstroSage-Llama-3.1-8B achieved an accuracy of 80.9% on the AstroMLab-1 benchmark, outperforming all other models in the 8-billion parameter class and performing comparably to GPT-4o. It also demonstrated an 8-point improvement over its baseline model, Meta-Llama-3.1-8B. In human blind rankings against Meta-Llama-3.1-8B-Instruct, evaluators preferred AstroSage-Llama-3.1-8B's answers in 73% of cases.",
+                "confidence": "certain"
+            },
+            "safety_metrics": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "factual_accuracy": {
+                "content": "AstroSage-Llama-3.1-8B achieved an accuracy of 80.9% on the AstroMLab-1 benchmark, which is comparable to GPT-4o (80.4%) and the best 90B-parameter open-weight Meta-Llama models (80.6%). This represents an 8-point improvement over its baseline model, Meta-Llama-3.1-8B (72.9%).",
+                "confidence": "certain"
+            },
+            "bias_metrics": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "cultural_sensitivity": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "robustness": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "ethical_considerations": {
+            "dual_use_risks": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "misinformation": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "intellectual_property": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "economic_impact": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "environmental_impact": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "cultural_appropriation": {
+                "content": "Not provided",
+                "confidence": "certain"
+            },
+            "privacy": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "consent": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "caveats_recommendations": {
+            "known_limitations": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "deployment_recommendations": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "monitoring_requirements": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "user_guidelines": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        }
+    }
+}

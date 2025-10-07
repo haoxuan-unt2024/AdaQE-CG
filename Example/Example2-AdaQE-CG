@@ -1,0 +1,221 @@
+{
+    "model_id": "AstroMLab/AstroSage-8B",
+    "generated_model_card": {
+        "model_details": {
+            "developer_information": {
+                "content": "The model was developed by AstroMLab.",
+                "confidence": "high"
+            },
+            "model_architecture": {
+                "content": "The model is based on Meta's Llama-3.1 8-billion parameter model. It was developed through a process involving continued pretraining (CPT) on a large corpus of astronomy literature, supervised fine-tuning (SFT) using carefully curated instruction-response pairs, and a model merge using the DARE-TIES method with Meta-Llama-3.1-8B-Instruct.",
+                "confidence": "high"
+            },
+            "model_size": {
+                "content": "8 billion parameters",
+                "confidence": "high"
+            },
+            "training_methodology": {
+                "content": "The model was developed through continued pretraining (CPT) on a large corpus of astronomy literature, followed by supervised fine-tuning (SFT) using carefully curated instruction-response pairs. The SFT dataset included millions of synthetically-generated question-answer pairs and other astronomical literature. The training involved 6 epochs, a learning rate of 1e-4, a cosine learning rate schedule with quadratic warmup, and 0.0 weight decay. The SFT-trained model was then merged with Meta-Llama-3.1-8B-Instruct using the DARE-TIES method at full density, BF16 precision, with weight parameters set to 0.75 for AstroSage-Llama-3.1-8B-SFT and 0.25 for Meta-Llama-3.1-8B-Instruct. The foundation model is Meta's Llama-3.1 8-billion parameter model.",
+                "confidence": "high"
+            },
+            "modalities": {
+                "content": "Natural Language",
+                "confidence": "high"
+            },
+            "version_information": {
+                "content": "The model is referred to as \"AstroSage-Llama-3.1-8B\".",
+                "confidence": "high"
+            },
+            "license": {
+                "content": "highly permissive Llama 3.1 Community License",
+                "confidence": "high"
+            },
+            "citation": {
+                "content": "Specific citation details for AstroMLab/AstroSage-8B are not provided in the text, but it is implied that the work is associated with these references: [8], [10], [11], [24], [2], [12; 13; 14; 15], [5; 6], [7], [9], [1].",
+                "confidence": "high"
+            },
+            "contact": {
+                "content": "For inquiries regarding data usage, collaboration, or access to specific subsets of their work, interested parties are encouraged to contact the corresponding author. The model weights are available on Hugging Face at https://huggingface.co/AstroMLab/AstroSage-8B.",
+                "confidence": "high"
+            }
+        },
+        "intended_use": {
+            "primary_applications": {
+                "content": "Domain-specialized natural-language AI assistant tailored for research in astronomy, astrophysics, cosmology, and astronomical instrumentation. Engaging in natural conversations and assisting with broader tasks while excelling in astronomy-specific applications. Providing factual information, acting as programming assistants, brainstorming ideas, and providing explanations tailored to the user's level of understanding or preferred style within astronomy. Potential for an \"agile research assistant\" capable of autonomously conducting literature reviews, identifying relevant hypotheses, carrying out data analysis, and formulating new research questions in astronomy. Enabling widespread access to advanced AI capabilities for astronomical education and research.",
+                "confidence": "high"
+            },
+            "target_users": {
+                "content": "Researchers in astronomy, astrophysics, cosmology, and astronomical instrumentation, as well as the broader astronomy community and institutions involved in astronomical research and education.",
+                "confidence": "high"
+            },
+            "supported_languages_domains": {
+                "content": "Astronomy, astrophysics, cosmology, and astronomical instrumentation.",
+                "confidence": "high"
+            },
+            "out_of_scope_uses": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "age_restrictions": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "generative_capabilities": {
+            "generation_quality": {
+                "content": "AstroSage-Llama-3.1-8B demonstrates impressive performance in subjective testing and the AstroMLab-1 benchmark. In human blind rankings against Meta-Llama-3.1-8B-Instruct, evaluators preferred AstroSage-Llama-3.1-8B answers in 73% of cases. It scores 80.9% on the AstroMLab-1 benchmark, outperforming all models in the 8-billion parameter class and performing on par with GPT-4o. The model successfully preserved most general capabilities without sacrificing gained astronomical expertise, engaging in natural conversations and assisting with broader tasks while excelling in astronomy-specific applications.",
+                "confidence": "high"
+            },
+            "content_types": {
+                "content": "The model is a domain-specialized natural-language AI assistant tailored for research in astronomy, astrophysics, cosmology, and astronomical instrumentation. It is trained on astronomy-related arXiv papers and millions of synthetically-generated question-answer pairs, along with other astronomical literature. It can provide factual information, act as a programming assistant, brainstorm ideas, and offer explanations tailored to the user's level of understanding or preferred style.",
+                "confidence": "high"
+            },
+            "length_limitations": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "consistency": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "latency": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "customization": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "safety_considerations": {
+            "content_safety": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "bias_analysis": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "fairness_metrics": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "red_team_testing": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "jailbreaking_resistance": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "child_safety": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "training_data": {
+            "training_corpus": {
+                "content": "The model underwent continued pretraining (CPT) on a dataset curated for astronomy, astrophysics, cosmology, and astronomical instrumentation. The primary components of the CPT dataset include approximately 250,000 arXiv preprints from 2007-2024 with primary or cross-listed categories in astro-ph (astrophysics) or gr-qc (general relativity and quantum cosmology). The most recent version of preprints with multiple versions was selected. Relevant articles from a depth-2 search through Wikipedia's astronomy and astrophysics categories, including directly belonging articles and linked articles, were also included. A selection of approximately 800 textbooks available online as PDFs or ebooks was also part of the dataset. For the majority of the dataset, PDF files were converted to Mathpix Markdown using Nougat OCR. Other sources were either already in Markdown or plain text. The CPT dataset had a plaintext filesize of 19.9 GB and contained 3.3 billion tokens.",
+                "confidence": "high"
+            },
+            "data_filtering": {
+                "content": "A multi-faceted approach was employed to create a comprehensive, high-quality, high-variety CPT corpus, focusing on maintaining a high quality threshold. For Wikipedia articles, a keyword-based exclusion was performed using custom keywords such as \"deity\", \"cyberspace\", \"mythological\", \"sports\", and so on. A cleaning procedure was applied to the training data by identifying paragraphs with high perplexity scores (above a manually chosen threshold, approximately 2% of the total data volume) and removing them. The perplexity was calculated as −⟨⟨ln P⟩⟩, where ⟨⟩ is the average log probability per token in each paragraph.",
+                "confidence": "high"
+            },
+            "demographic_representation": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "language_coverage": {
+                "content": "The model uses the Llama-3.1 tokenizer, which employs a variant of tiktoken with UTF-flexible encoding. Information about specific languages covered beyond what is implied by the use of a standard tokenizer is not provided.",
+                "confidence": "high"
+            },
+            "consent_privacy": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "evaluation_datasets": {
+                "content": "The model was evaluated on a multiple-choice question benchmark from the first paper in this series [11, AstroMLab 1]. It was also evaluated on several general-purpose benchmarks. Direct preference testing was conducted against a similar model that was not specialized in astronomy.",
+                "confidence": "high"
+            }
+        },
+        "performance_metrics": {
+            "generation_quality_metrics": {
+                "content": "The model exhibits enhanced instruction-following capabilities and improved performance on the AstroMLab-1 multiple-choice question benchmark in both few-shot and structured output scenarios. AstroSage-Llama-3.1-8B achieved an accuracy of 80.9% on the AstroMLab-1 benchmark, comparable to OpenAI's GPT-4o (80.4%) and Meta-Llama models (80.6%). This represents an 8-point improvement over its baseline, Meta-Llama-3.1-8B (72.9%). The model was trained using supervised fine-tuning with over 8.8 million high-quality Q&A pairs, meticulously evaluated for Correctness, Stand-alone, Pertinence, and Overall Quality, with only those scoring perfectly retained.",
+                "confidence": "high"
+            },
+            "safety_metrics": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "factual_accuracy": {
+                "content": "The model achieved 80.9% accuracy on the AstroMLab-1 benchmark, which consists of 4,425 high-quality, human-verified multiple-choice questions across astronomy, astrophysics, cosmology, and instrumentation. The supervised fine-tuning process emphasized 'Correctness' as a key evaluation criterion, ensuring the factual accuracy of answers in relation to questions and adherence to current scientific understanding.",
+                "confidence": "high"
+            },
+            "bias_metrics": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "cultural_sensitivity": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "robustness": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "ethical_considerations": {
+            "dual_use_risks": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "misinformation": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "intellectual_property": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "economic_impact": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "environmental_impact": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "cultural_appropriation": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "privacy": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "consent": {
+                "content": "Not provided",
+                "confidence": "low"
+            }
+        },
+        "caveats_recommendations": {
+            "known_limitations": {
+                "content": "AstroMLab/AstroSage-8B has limitations in memory capacity and reasoning depth, particularly with complex multi-step reasoning and sophisticated calculations, where larger general-purpose models perform better. There is also a noted decrease in instruction following (IF-EVAL) compared to the Llama-3.1 instruct model, likely due to reliance on proprietary training data for this capability.",
+                "confidence": "high"
+            },
+            "deployment_recommendations": {
+                "content": "Optimized for efficient deployment.",
+                "confidence": "low"
+            },
+            "monitoring_requirements": {
+                "content": "Not provided",
+                "confidence": "low"
+            },
+            "user_guidelines": {
+                "content": "The model is made widely available to foster collaboration and innovation in the astronomy community. Researchers are encouraged to build upon the work and contribute to the development of specialized AI assistants for scientific domains. For access to specific subsets of the work, interested parties are encouraged to contact the corresponding author.",
+                "confidence": "high"
+            }
+        }
+    }
+}
