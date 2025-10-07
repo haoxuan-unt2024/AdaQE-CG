@@ -1,4 +1,4 @@
-Evaluate by Gemini 2.5 Pro
+Evaluate by Gemini 2.5 Pro (Only compare Dataset Details\Dataset Structure\Data Collection)
 
 ### Overall Summary
 
