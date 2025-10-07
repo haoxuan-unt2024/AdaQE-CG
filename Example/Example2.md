@@ -42,3 +42,19 @@ Zero-shot serves as a decent high-level summary but lacks technical depth. It su
 * **A**: Accuracy
 * **C**: Consistency
 * **U**: Usefulness
+
+###  Evaluation Criteria:
+For each generated card, please evaluate the following aspects:
+Faithfulness (F): Does the generated card accurately reflect the information from the Hugging Face page and related papers, without introducing unsupported claims or omitting key points?
+Relevance (R): Is the content in the generated card focused on the specific category being evaluated, avoiding unrelated or off-topic information?
+Accuracy (A): Are the statements in the generated card factually correct based on the available references?
+Consistency (C): Is the information within the card internally consistent, with no contradictions or logical gaps?
+Usefulness (U): Does the generated card provide clear, practical, and helpful information for users or researchers who want to understand or use the model or dataset?
+Additional Evaluation Considerations:
+When making your judgments, please consider the following categories:
+Accurate facts: Information that can be directly verified from the source materials
+Vague/ambiguous facts: Information that is partially correct but lacks precision or clarity
+Logical reasoning: Content that follows logical deduction or reasonable inference
+Illogical reasoning: Content that contains logical contradictions or unsupported conclusions
+Acceptable inferences: Results that involve reasonable speculation or extrapolation based on available evidence
+Ignore the 'confidence' field during evaluation. Assign a score from 1 to 5 for each category, for every algorithm in both the data and model files.
